@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor Panel | Centro IA UCA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-dark">
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-3 col-lg-2 dashboard-sidebar">
+                <div class="px-3 mb-5">
+                    <h5 class="h-tech">EDITOR HUB</h5>
+                </div>
+                <a href="editor_dashboard.html" class="sidebar-link active">Resumen</a>
+                <a href="editor_posts.html" class="sidebar-link">Artículos</a>
+                <a href="editor_categorias.html" class="sidebar-link">Categorías</a>
+                <hr class="border-secondary my-4">
+                <a href="index.html" class="sidebar-link">Vista Pública</a>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="col-md-9 col-lg-10 p-5">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h2>Panel de Editor</h2>
+                    <a href="editor_posts.html" class="btn btn-uca btn-sm">+ Nuevo Artículo</a>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="row g-4 mb-5">
+                    <div class="col-md-4">
+                        <div class="glass-card text-center p-4">
+                            <h3 class="mb-1">12</h3>
+                            <p class="text-muted small mb-0">Posts Publicados</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="glass-card text-center p-4">
+                            <h3 class="mb-1">1.2k</h3>
+                            <p class="text-muted small mb-0">Lecturas Totales</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="glass-card text-center p-4">
+                            <h3 class="mb-1">5</h3>
+                            <p class="text-muted small mb-0">Comentarios Pendientes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h4 class="mb-4">Artículos Recientes</h4>
+                    <div class="table-responsive">
+                        <table class="table table-dark table-hover mb-0">
+                            <thead>
+                                <tr class="text-muted small">
+                                    <th>Título</th>
+                                    <th>Pilar</th>
+                                    <th>Fecha</th>
+                                    <th>Estado</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>La ética en los modelos...</td>
+                                    <td><span class="badge badge-humano">Factor Humano</span></td>
+                                    <td>08/04/2026</td>
+                                    <td><span class="text-success">Publicado</span></td>
+                                    <td><a href="#" class="text-white-50 small">Editar</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Guía RAIP v2.1</td>
+                                    <td><span class="badge badge-laboratorio">Laboratorio</span></td>
+                                    <td>05/04/2026</td>
+                                    <td><span class="text-warning">Borrador</span></td>
+                                    <td><a href="#" class="text-white-50 small">Editar</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>

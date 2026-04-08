@@ -1,0 +1,138 @@
+/* Main Styles - Centro IA UCA Portal */
+:root {
+    --uca-blue: #003366;
+    --uca-blue-light: #004d99;
+    --tech-dark: #0f172a;
+    --tech-gray: #1e293b;
+    --accent-glow: rgba(0, 102, 204, 0.4);
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+/* Contrast Fixes for Dark Theme */
+.text-muted {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+body {
+    background-color: var(--tech-dark);
+    color: var(--text-main);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+/* Glassmorphism Components */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px var(--accent-glow);
+}
+
+/* Pillar Badges & Colors */
+.pilar-humano { border-left: 4px solid #3b82f6; } /* Blue */
+.pilar-laboratorio { border-left: 4px solid #10b981; } /* Emerald */
+.pilar-tendencias { border-left: 4px solid #8b5cf6; } /* Violet */
+
+.badge-humano { background-color: #3b82f6; }
+.badge-laboratorio { background-color: #10b981; }
+.badge-tendencias { background-color: #8b5cf6; }
+
+/* Navbar */
+.navbar-uca {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Typography */
+h1, h2, h3, .h-tech {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #fff 0%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Forms */
+.form-control {
+    background: var(--tech-gray);
+    border: 1px solid var(--glass-border);
+    color: white;
+}
+
+.form-label.text-muted {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-weight: 500;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.form-control:focus {
+    background: var(--tech-gray);
+    border-color: var(--uca-blue-light);
+    box-shadow: 0 0 0 0.25rem var(--accent-glow);
+    color: white;
+}
+
+/* Buttons */
+.btn-uca {
+    background-color: var(--uca-blue);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-uca:hover {
+    background-color: var(--uca-blue-light);
+    transform: scale(1.02);
+    box-shadow: 0 0 20px var(--accent-glow);
+    color: white;
+}
+
+/* Sidebar & Dashboards */
+.dashboard-sidebar {
+    background: var(--tech-gray);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+.sidebar-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-link:hover, .sidebar-link.active {
+    background: var(--glass-bg);
+    color: var(--text-main);
+}

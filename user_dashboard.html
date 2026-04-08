@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Centro IA UCA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-dark">
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-3 col-lg-2 dashboard-sidebar">
+                <div class="px-3 mb-5">
+                    <h5 class="h-tech">MI PANEL</h5>
+                </div>
+                <a href="user_dashboard.html" class="sidebar-link active">Favoritos</a>
+                <a href="#" class="sidebar-link">Mis Comentarios</a>
+                <a href="perfil.html" class="sidebar-link">Configuración</a>
+                <hr class="border-secondary my-4">
+                <a href="index.html" class="sidebar-link">Volver al Sitio</a>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="col-md-9 col-lg-10 p-5">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h2>Contenido Guardado</h2>
+                    <div class="text-muted small">Bienvenido, Mateo</div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Favorite Item 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="glass-card p-0 overflow-hidden">
+                            <div style="height: 120px; background: #3b82f6; opacity: 0.3;"></div>
+                            <div class="p-3">
+                                <span class="badge badge-humano mb-2">Factor Humano</span>
+                                <h5 class="mb-2">La ética en los modelos...</h5>
+                                <p class="small text-muted mb-3">Guardado el 01/04/2026</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <a href="post.html" class="btn btn-sm btn-outline-light">Leer</a>
+                                    <button class="btn btn-sm text-danger border-0">Quitar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="mt-5 mb-4">Comentarios Recientes</h2>
+                <div class="glass-card">
+                    <div class="mb-3 pb-3 border-bottom border-secondary">
+                        <p class="mb-1 text-white">"Muy interesante el enfoque de RAIP..."</p>
+                        <span class="small text-muted">En: <a href="#" class="text-primary text-decoration-none">Introducción a RAIP</a> • Hace 2 días</span>
+                    </div>
+                    <div class="mb-0">
+                        <p class="mb-1 text-white">"¿Cuándo publican la parte 2?"</p>
+                        <span class="small text-muted">En: <a href="#" class="text-primary text-decoration-none">IA y Comunicación</a> • Hace 5 días</span>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>

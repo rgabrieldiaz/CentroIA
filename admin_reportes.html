@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes | Centro IA UCA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-dark">
+
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-md-3 col-lg-2 dashboard-sidebar">
+                <div class="px-3 mb-5"><h5 class="h-tech">ADMIN CONSOLE</h5></div>
+                <a href="admin_dashboard.html" class="sidebar-link">Vista General</a>
+                <a href="admin_usuarios.html" class="sidebar-link">Gestión Usuarios</a>
+                <a href="admin_reportes.html" class="sidebar-link active">Reportes & Analítica</a>
+                <hr class="border-secondary my-4">
+                <a href="index.html" class="sidebar-link">Vista Pública</a>
+            </nav>
+
+            <main class="col-md-9 col-lg-10 p-5">
+                <h2 class="mb-5">Reportes de Lectura por Pilar</h2>
+
+                <div class="row g-4">
+                    <!-- Metrics by Pillar -->
+                    <div class="col-md-4">
+                        <div class="glass-card pilar-humano h-100">
+                            <h5 class="text-white mb-3">Factor Humano</h5>
+                            <div class="display-6 text-white mb-2">4.2k</div>
+                            <p class="text-muted small">Lecturas acumuladas</p>
+                            <div class="progress bg-dark" style="height: 8px;">
+                                <div class="progress-bar bg-primary" role="progressbar" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="glass-card pilar-laboratorio h-100">
+                            <h5 class="text-white mb-3">Laboratorio</h5>
+                            <div class="display-6 text-white mb-2">2.8k</div>
+                            <p class="text-muted small">Lecturas acumuladas</p>
+                            <div class="progress bg-dark" style="height: 8px;">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: 45%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="glass-card pilar-tendencias h-100">
+                            <h5 class="text-white mb-3">Tendencias</h5>
+                            <div class="display-6 text-white mb-2">3.1k</div>
+                            <p class="text-muted small">Lecturas acumuladas</p>
+                            <div class="progress bg-dark" style="height: 8px;">
+                                <div class="progress-bar bg-violet" role="progressbar" style="width: 60%; background-color: #8b5cf6;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Engagement Chart Placeholder -->
+                <div class="glass-card mt-5">
+                    <h4 class="mb-4 text-white">Engagement Mensual Académico</h4>
+                    <div style="height: 300px; background: rgba(255,255,255,0.02); border-radius: 12px; border: 1px dashed var(--glass-border); display: flex; align-items: center; justify-content: center;">
+                        <span class="text-muted">Espacio para Gráfico de Chart.js</span>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>
